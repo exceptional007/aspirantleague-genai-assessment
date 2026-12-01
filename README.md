@@ -117,9 +117,8 @@ python -m eval.run
 - **Mandatory Reasoning Challenge:** [reasoning.md](reasoning-challenge/reasoning.md)
 - **Demo Recording Guide:** [DEMO_SCRIPT.md](DEMO_SCRIPT.md)
 - **Demo Videos:**
-  - **PS1 Demo Video:** https://drive.google.com/file/d/1_QyrVp-lAWzQyWr7nlDsCBEB41t_JvNp/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com *(link provided by author; permissions/contents not verified)*
-  - **PS5 Demo Video:** https://drive.google.com/file/d/1swQM389oIfvJLixzYmRVtqJbpwVQeb-P/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com *(link provided by author; permissions/contents not verified)*
-
+  - **PS1 Demo Video:** https://drive.google.com/file/d/1_QyrVp-lAWzQyWr7nlDsCBEB41t_JvNp/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com
+  - **PS5 Demo Video:** https://drive.google.com/file/d/1swQM389oIfvJLixzYmRVtqJbpwVQeb-P/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com 
 ## Limitations
 
 - **Evaluation status:** Recorded metrics in `ps1-rag-qa/docs/evaluation.md` (`LLM=groq:openai/gpt-oss-20b`, `Embeddings=sentence_transformers (all-MiniLM-L6-v2)`) and `ps5-doc-extraction/docs/evaluation.md` (`groq:openai/gpt-oss-20b`) reflect live **Groq** evaluation runs. Live **Gemini** evaluations (`LLM_PROVIDER=gemini`) have **not yet been run** and must be executed locally with your system `GEMINI_API_KEY`/`GOOGLE_API_KEY` if you want Gemini-measured metrics. `pytest -v` uses deterministic offline mocks (`MOCK_LLM=1`).
