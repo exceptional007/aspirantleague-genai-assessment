@@ -121,7 +121,7 @@ $env:MOCK_LLM="1"; python -m eval.run
 - [Design Decisions](docs/decisions.md)
 - [Evaluation Report](docs/evaluation.md)
 - [Mandatory Reasoning Challenge](../reasoning-challenge/reasoning.md)
-- **Demo Video:** https://drive.google.com/file/d/1_QyrVp-lAWzQyWr7nlDsCBEB41t_JvNp/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com *(link provided by author; permissions/contents not verified)* — see [DEMO_SCRIPT.md](../DEMO_SCRIPT.md)
+- **Demo Video:** https://drive.google.com/file/d/1_QyrVp-lAWzQyWr7nlDsCBEB41t_JvNp/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com  — see [DEMO_SCRIPT.md](../DEMO_SCRIPT.md)
 
 ## Limitations and Improvements
 
