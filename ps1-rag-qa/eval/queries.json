@@ -1,0 +1,145 @@
+[
+  {
+    "id": "q1_core_hours",
+    "category": "answerable",
+    "question": "What are NovaLeaf Software's core collaboration hours?",
+    "expected_source": "company_handbook.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["10:00", "4:00"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q2_stipend",
+    "category": "answerable",
+    "question": "How much is the home office equipment stipend for new hires?",
+    "expected_source": "remote_work_policy.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["500"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q3_followup_receipts",
+    "category": "follow_up",
+    "question": "How many days do I have to submit receipts for it?",
+    "expected_source": "remote_work_policy.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["60"],
+    "expect_conflict": false,
+    "history": [
+      {"role": "user", "content": "How much is the home office equipment stipend for new hires?"},
+      {"role": "assistant", "content": "New hires receive a one-time $500 home office equipment stipend."}
+    ]
+  },
+  {
+    "id": "q4_internet_reimbursement",
+    "category": "answerable",
+    "question": "What is the monthly home internet reimbursement amount?",
+    "expected_source": "remote_work_policy.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["50"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q5_mfa_password",
+    "category": "answerable",
+    "question": "What is the minimum password length and MFA requirement?",
+    "expected_source": "it_security_policy.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["14", "MFA"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q6_incident_reporting",
+    "category": "answerable",
+    "question": "How quickly must a lost corporate laptop or phishing email be reported?",
+    "expected_source": "it_security_policy.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["2 hours"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q7_leafsync_platforms",
+    "category": "answerable",
+    "question": "Which operating systems does LeafSync v2.4 support?",
+    "expected_source": "leafsync_product_faq.pdf",
+    "expected_answerable": true,
+    "expected_keywords": ["Windows", "macOS", "Linux"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q8_leafsync_error_ls409",
+    "category": "answerable",
+    "question": "What does error code LS-409 mean in LeafSync?",
+    "expected_source": "leafsync_product_faq.pdf",
+    "expected_answerable": true,
+    "expected_keywords": ["conflict"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q9_duplicate_training",
+    "category": "duplicate",
+    "question": "Within how many days of onboarding must employees complete annual security awareness training?",
+    "expected_source": "company_handbook.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["30"],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q10_conflict_pto",
+    "category": "conflict",
+    "question": "How many days of paid time off do full-time employees receive per year?",
+    "expected_source": "company_handbook.txt",
+    "expected_answerable": true,
+    "expected_keywords": ["20", "15"],
+    "expect_conflict": true,
+    "history": []
+  },
+  {
+    "id": "q11_unanswerable_stock",
+    "category": "unanswerable",
+    "question": "What is NovaLeaf Software's current NASDAQ stock ticker price?",
+    "expected_source": null,
+    "expected_answerable": false,
+    "expected_keywords": [],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q12_unanswerable_ceo",
+    "category": "unanswerable",
+    "question": "Who is the Chief Executive Officer of NovaLeaf Software and where did they graduate?",
+    "expected_source": null,
+    "expected_answerable": false,
+    "expected_keywords": [],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q13_unanswerable_cafeteria",
+    "category": "unanswerable",
+    "question": "Does the NovaLeaf office cafeteria serve vegan lunch options on Fridays?",
+    "expected_source": null,
+    "expected_answerable": false,
+    "expected_keywords": [],
+    "expect_conflict": false,
+    "history": []
+  },
+  {
+    "id": "q14_unanswerable_pricing",
+    "category": "unanswerable",
+    "question": "How much does a LeafSync Enterprise license cost per seat per month?",
+    "expected_source": null,
+    "expected_answerable": false,
+    "expected_keywords": [],
+    "expect_conflict": false,
+    "history": []
+  }
+]

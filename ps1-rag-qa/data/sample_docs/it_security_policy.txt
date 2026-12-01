@@ -1,0 +1,10 @@
+NovaLeaf Software - IT Security Policy
+
+1. Authentication and Passwords
+Multi-factor authentication (MFA) using an authenticator app or hardware security key is mandatory for all corporate accounts, VPN connections, and cloud consoles. Passwords must be at least 14 characters long, stored in the approved password manager, and rotated immediately if compromise is suspected.
+
+2. Security Training Requirement
+All employees must complete annual security awareness training within 30 days of onboarding. Completion is tracked automatically in the internal learning portal, and reminders are sent seven days before the deadline. Employees who miss the 30-day window will have temporary production repository access paused until the training module and short quiz are finished.
+
+3. Incident Reporting
+Suspected phishing emails, unauthorized access, or lost corporate laptops must be reported within 2 hours to the IT Security team at security@novaleaf.example.

@@ -1,0 +1,25 @@
+{
+  "filename": "inv_05_uk_consulting_gbp.pdf",
+  "layout": "classic",
+  "expected_status": 200,
+  "invoice_number": "UK-2026-055",
+  "invoice_date": "2026-07-01",
+  "due_date": "2026-07-31",
+  "vendor_name": "Thames Advisory Ltd",
+  "buyer_name": "Cotswold Energy",
+  "currency": "GBP",
+  "subtotal": 3000.0,
+  "tax": 600.0,
+  "total": 3600.0,
+  "line_items": [
+    {
+      "description": "Security Audit",
+      "quantity": 2,
+      "unit_price": 1500.0,
+      "amount": 3000.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}

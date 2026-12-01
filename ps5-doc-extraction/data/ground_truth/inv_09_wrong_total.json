@@ -1,0 +1,27 @@
+{
+  "filename": "inv_09_wrong_total.pdf",
+  "layout": "classic",
+  "expected_status": 200,
+  "invoice_number": "INV-2026-009",
+  "invoice_date": "2026-09-01",
+  "due_date": "2026-09-30",
+  "vendor_name": "ErrorProne Billing",
+  "buyer_name": "Maple Manufacturing",
+  "currency": "USD",
+  "subtotal": 1000.0,
+  "tax": 100.0,
+  "total": 1250.0,
+  "line_items": [
+    {
+      "description": "Machining Parts",
+      "quantity": 4,
+      "unit_price": 250.0,
+      "amount": 1000.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": [
+    "total_mismatch"
+  ]
+}

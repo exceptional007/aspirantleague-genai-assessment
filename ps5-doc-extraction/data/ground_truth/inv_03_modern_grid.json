@@ -1,0 +1,25 @@
+{
+  "filename": "inv_03_modern_grid.pdf",
+  "layout": "modern_two_col",
+  "expected_status": 200,
+  "invoice_number": "INV-2026-003",
+  "invoice_date": "2026-05-15",
+  "due_date": "2026-06-15",
+  "vendor_name": "DataForge Analytics",
+  "buyer_name": "Summit Logistics",
+  "currency": "USD",
+  "subtotal": 900.0,
+  "tax": 90.0,
+  "total": 990.0,
+  "line_items": [
+    {
+      "description": "ETL Pipeline Setup",
+      "quantity": 3,
+      "unit_price": 300.0,
+      "amount": 900.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}

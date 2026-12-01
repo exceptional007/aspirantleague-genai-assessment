@@ -1,0 +1,6 @@
+{
+  "filename": "inv_12_not_a_pdf.txt",
+  "layout": "non_pdf",
+  "expected_status": 415,
+  "expected_error_type": "UnsupportedFileTypeError"
+}

@@ -1,0 +1,10 @@
+NovaLeaf Software - Employee Handbook (2025 Edition)
+
+1. Core Working Hours
+NovaLeaf Software operates with flexible schedules built around core collaboration hours from 10:00 AM to 4:00 PM in each employee's local time zone. Teams schedule recurring standups, sprint planning, and architecture design reviews inside this window so distributed engineers can collaborate in real time without late-night meetings.
+
+2. Paid Time Off (PTO)
+Full-time employees at NovaLeaf Software receive 20 days of paid time off per year, accrued monthly starting on the first day of employment. Unused PTO up to 5 days may roll over into the next calendar year, and managers encourage team members to take at least one consecutive week off each year to recharge.
+
+3. Onboarding and Compliance
+All employees must complete annual security awareness training within 30 days of onboarding. Completion is tracked automatically in the internal learning portal, and reminders are sent seven days before the deadline. Employees who miss the 30-day window will have temporary production repository access paused until the training module and short quiz are finished.

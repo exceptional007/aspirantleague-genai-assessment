@@ -1,0 +1,28 @@
+{
+  "filename": "inv_07_missing_fields.pdf",
+  "layout": "classic",
+  "expected_status": 200,
+  "invoice_number": "INV-2026-007",
+  "invoice_date": "2026-08-12",
+  "due_date": null,
+  "vendor_name": "SimpleTools Inc",
+  "buyer_name": "Oakridge Schools",
+  "currency": "USD",
+  "subtotal": 500.0,
+  "tax": null,
+  "total": 500.0,
+  "line_items": [
+    {
+      "description": "Annual License",
+      "quantity": 5,
+      "unit_price": 100.0,
+      "amount": 500.0
+    }
+  ],
+  "expected_missing": [
+    "due_date",
+    "tax"
+  ],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}

@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Vector DB, local uploads & logs
+data/chroma_db/
+data/uploads/
+logs/
+*.jsonl
+
+# Python caches & build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Downloaded model files & caches
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.onnx
+.cache/

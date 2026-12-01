@@ -1,0 +1,6 @@
+{
+  "filename": "inv_11_scanned_image_only.pdf",
+  "layout": "scanned_image_only",
+  "expected_status": 422,
+  "expected_error_type": "ScannedPDFError"
+}

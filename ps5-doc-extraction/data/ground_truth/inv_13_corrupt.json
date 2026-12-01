@@ -1,0 +1,6 @@
+{
+  "filename": "inv_13_corrupt.pdf",
+  "layout": "corrupt_pdf",
+  "expected_status": 422,
+  "expected_error_type": "InvalidPDFError"
+}

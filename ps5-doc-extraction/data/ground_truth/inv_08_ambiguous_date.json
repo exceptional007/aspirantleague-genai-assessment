@@ -1,0 +1,29 @@
+{
+  "filename": "inv_08_ambiguous_date.pdf",
+  "layout": "classic",
+  "expected_status": 200,
+  "invoice_number": "INV-2026-008",
+  "invoice_date": "01/02/2026",
+  "due_date": "2026-03-01",
+  "vendor_name": "GlobalLink Corp",
+  "buyer_name": "Pacific Imports",
+  "currency": "USD",
+  "subtotal": 750.0,
+  "tax": 75.0,
+  "total": 825.0,
+  "line_items": [
+    {
+      "description": "Freight Coordination",
+      "quantity": 3,
+      "unit_price": 250.0,
+      "amount": 750.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [
+    "invoice_date"
+  ],
+  "expected_issue_codes": [
+    "ambiguous_date"
+  ]
+}

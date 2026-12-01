@@ -1,0 +1,37 @@
+{
+  "filename": "inv_10_multipage.pdf",
+  "layout": "multipage",
+  "expected_status": 200,
+  "invoice_number": "INV-2026-010",
+  "invoice_date": "2026-10-01",
+  "due_date": "2026-10-31",
+  "vendor_name": "Horizon Engineering",
+  "buyer_name": "Atlas Aerospace",
+  "currency": "USD",
+  "subtotal": 2000.0,
+  "tax": 200.0,
+  "total": 2200.0,
+  "line_items": [
+    {
+      "description": "Structural Analysis",
+      "quantity": 2,
+      "unit_price": 400.0,
+      "amount": 800.0
+    },
+    {
+      "description": "Thermal Simulation",
+      "quantity": 1,
+      "unit_price": 500.0,
+      "amount": 500.0
+    },
+    {
+      "description": "CAD Review",
+      "quantity": 2,
+      "unit_price": 350.0,
+      "amount": 700.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}

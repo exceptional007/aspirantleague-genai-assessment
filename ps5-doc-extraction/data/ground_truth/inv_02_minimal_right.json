@@ -1,0 +1,25 @@
+{
+  "filename": "inv_02_minimal_right.pdf",
+  "layout": "right_aligned",
+  "expected_status": 200,
+  "invoice_number": "INV-2026-002",
+  "invoice_date": "2026-04-10",
+  "due_date": "2026-05-10",
+  "vendor_name": "BrightPixel Studio",
+  "buyer_name": "Harbor Retail",
+  "currency": "USD",
+  "subtotal": 2500.0,
+  "tax": 200.0,
+  "total": 2700.0,
+  "line_items": [
+    {
+      "description": "UI Design Sprint",
+      "quantity": 10,
+      "unit_price": 250.0,
+      "amount": 2500.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}

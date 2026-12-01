@@ -1,0 +1,25 @@
+{
+  "filename": "inv_04_freelancer_eur.pdf",
+  "layout": "right_aligned",
+  "expected_status": 200,
+  "invoice_number": "FR-2026-014",
+  "invoice_date": "2026-06-01",
+  "due_date": "2026-06-21",
+  "vendor_name": "Elena Rostova Consulting",
+  "buyer_name": "Berlin Mobility GmbH",
+  "currency": "EUR",
+  "subtotal": 1600.0,
+  "tax": 304.0,
+  "total": 1904.0,
+  "line_items": [
+    {
+      "description": "Backend Architecture",
+      "quantity": 8,
+      "unit_price": 200.0,
+      "amount": 1600.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}

@@ -1,0 +1,25 @@
+{
+  "filename": "inv_06_india_saas_inr.pdf",
+  "layout": "modern_two_col",
+  "expected_status": 200,
+  "invoice_number": "IN-2026-088",
+  "invoice_date": "2026-08-05",
+  "due_date": "2026-09-04",
+  "vendor_name": "Kaveri SaaS Pvt Ltd",
+  "buyer_name": "Deccan FinTech",
+  "currency": "INR",
+  "subtotal": 10000.0,
+  "tax": 1800.0,
+  "total": 11800.0,
+  "line_items": [
+    {
+      "description": "Annual API Subscription",
+      "quantity": 1,
+      "unit_price": 10000.0,
+      "amount": 10000.0
+    }
+  ],
+  "expected_missing": [],
+  "expected_ambiguous": [],
+  "expected_issue_codes": []
+}
