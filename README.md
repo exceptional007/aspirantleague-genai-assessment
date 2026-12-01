@@ -13,7 +13,6 @@ This repository contains two end-to-end Generative AI engineering projects and a
 ```text
 .
 ├── .gitignore
-├── DEMO_SCRIPT.md
 ├── README.md
 ├── ps1-rag-qa/
 │   ├── api/
@@ -115,7 +114,6 @@ python -m eval.run
 - **PS1 (`ps1-rag-qa`):** [README](ps1-rag-qa/README.md) · [Architecture](ps1-rag-qa/docs/architecture.md) · [Decisions](ps1-rag-qa/docs/decisions.md) · [Evaluation](ps1-rag-qa/docs/evaluation.md)
 - **PS5 (`ps5-doc-extraction`):** [README](ps5-doc-extraction/README.md) · [Architecture](ps5-doc-extraction/docs/architecture.md) · [Decisions](ps5-doc-extraction/docs/decisions.md) · [Evaluation](ps5-doc-extraction/docs/evaluation.md)
 - **Mandatory Reasoning Challenge:** [reasoning.md](reasoning-challenge/reasoning.md)
-- **Demo Recording Guide:** [DEMO_SCRIPT.md](DEMO_SCRIPT.md)
 - **Demo Videos:**
   - **PS1 Demo Video:** https://drive.google.com/file/d/1_QyrVp-lAWzQyWr7nlDsCBEB41t_JvNp/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com
   - **PS5 Demo Video:** https://drive.google.com/file/d/1swQM389oIfvJLixzYmRVtqJbpwVQeb-P/view?usp=drivesdk&authuser=akshhatsri7843%40gmail.com 
